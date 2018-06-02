@@ -1,1 +1,1 @@
-Welcome to the asuro-bluetooth-joystick wiki!
+Willkommen auf dem Asuro-Bluetooth-Joystick Wiki!

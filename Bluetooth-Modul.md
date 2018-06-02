@@ -14,3 +14,6 @@ Auf einem Stück Lochraster könnte der Aufbau wie folgt aussehen
 [[/images/bluetooth-board-front.jpg]]
 [[/images/bluetooth-board-back.jpg]]
 
+Aufgesteckt sieht das dann so aus:
+
+[[/images/board-on-asuro.jpg]]
