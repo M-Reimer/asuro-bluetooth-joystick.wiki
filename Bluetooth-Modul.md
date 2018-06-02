@@ -9,3 +9,8 @@ Der wesentliche Unterschied zwischen dem offiziellen Modul und den günstigen Mo
 
 [[/images/bluetooth-wiring.jpg]]
 
+Auf einem Stück Lochraster könnte der Aufbau wie folgt aussehen
+
+[[/images/bluetooth-board-front.jpg]]
+[[/images/bluetooth-board-back.jpg]]
+
