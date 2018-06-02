@@ -7,5 +7,5 @@ Das offizielle Bluetooth-Modul für die Arexx-Roboter ist mit 30 Euro relativ te
 
 Der wesentliche Unterschied zwischen dem offiziellen Modul und den günstigen Modulen ist ein Pegelwandler für die "RX"-Leitung, der aus zwei Widerständen besteht.
 
-[[/images/bluetooth-wiring.svg]]
+[[/images/bluetooth-wiring.jpg]]
 
